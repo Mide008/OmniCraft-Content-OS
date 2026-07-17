@@ -1,0 +1,6 @@
+export const CONTENT_OS_SEED = [
+  { title: 'A01 - Design Engineer title matters', pillar: 'Authority', category: 'Design Engineering', format: 'Long', hook: "I'm a Design Engineer—here's why that title matters more than 'UX/UI' or 'Frontend' alone", platform: 'LinkedIn', intent: 'build-authority', income_route: 'Portfolio Authority', audience: 'Designers, founders, creative leaders' },
+  { title: 'A02 - 3 decisions that turned Lagos studio into product studio', pillar: 'Authority', category: 'Studio Business', format: 'Thread', hook: 'The 3 decisions that turned my Lagos studio from a service shop into a product studio', platform: 'LinkedIn', intent: 'build-authority', income_route: 'Design Service', audience: 'Designers, founders, creative leaders' },
+  // ... paste all 56 items from the earlier list (see full file at the end)
+  { title: 'PR12 - Studio 12-month growth mapped', pillar: 'Proof', category: 'Studio Business', format: 'Carousel', hook: "Our studio's 12-month growth mapped (team, revenue, churn)", platform: 'LinkedIn', intent: 'build-authority', income_route: 'Portfolio Authority', audience: 'Designers, founders, creative leaders' }
+]

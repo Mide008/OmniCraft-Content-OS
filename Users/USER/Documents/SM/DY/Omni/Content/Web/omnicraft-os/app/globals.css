@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 36 20% 97%;
+    --foreground: 0 0% 8%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 8%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 8%;
+    --primary: 38 47% 47%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 36 15% 92%;
+    --secondary-foreground: 0 0% 8%;
+    --muted: 36 15% 93%;
+    --muted-foreground: 0 0% 40%;
+    --accent: 38 47% 47%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 0% / 0.08;
+    --input: 0 0% 0% / 0.1;
+    --ring: 38 47% 47%;
+    --radius: 0.875rem;
+  }
+
+  .dark {
+    --background: 220 24% 4%;
+    --foreground: 220 20% 95%;
+    --card: 220 20% 6%;
+    --card-foreground: 220 20% 95%;
+    --popover: 220 20% 7%;
+    --popover-foreground: 220 20% 95%;
+    --primary: 38 47% 53%;
+    --primary-foreground: 0 0% 6%;
+    --secondary: 220 16% 11%;
+    --secondary-foreground: 220 20% 95%;
+    --muted: 220 16% 10%;
+    --muted-foreground: 220 10% 55%;
+    --accent: 38 47% 53%;
+    --accent-foreground: 0 0% 6%;
+    --destructive: 0 65% 58%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 100% / 0.08;
+    --input: 0 0% 100% / 0.1;
+    --ring: 38 47% 53%;
+  }
+
+  * { @apply border-border; }
+  body { @apply bg-background text-foreground; font-feature-settings: "rlig" 1, "calt" 1; }
+}
+
+@layer components {
+  .gold-gradient {
+    background: linear-gradient(135deg, #c9983a, #e8bb6a);
+  }
+  .gold-text-gradient {
+    background: linear-gradient(135deg, #c9983a, #e8bb6a);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .card-glass {
+    @apply bg-card/60 backdrop-blur-sm border border-border/60;
+  }
+  .shimmer {
+    background: linear-gradient(90deg, transparent, hsl(var(--muted)), transparent);
+    background-size: 200% 100%;
+  }
+  .scrollbar-thin {
+    scrollbar-width: thin;
+  }
+  .scrollbar-thin::-webkit-scrollbar { width: 5px; height: 5px; }
+  .scrollbar-thin::-webkit-scrollbar-track { background: transparent; }
+  .scrollbar-thin::-webkit-scrollbar-thumb { background: hsl(var(--muted-foreground) / 0.25); border-radius: 3px; }
+}
+
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+}
